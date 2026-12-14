@@ -60,15 +60,6 @@ Integration tests exercise CRUD, validation, team isolation, and team-key authen
 
 I would add user identity and team membership, PostgreSQL plus Flyway migrations, optimistic concurrency, and operational health/metrics. I would stop treating team API keys as a sufficient user-authentication mechanism once the service moved beyond a trusted internal prototype.
 
-## Publishing
+## Source repository
 
-This starter directory did not include a GitHub remote. To publish it, create a GitHub repository and run:
-
-```sh
-git init
-git add .
-git commit -m "Build team notes REST API"
-git branch -M main
-git remote add origin https://github.com/<your-account>/<your-repository>.git
-git push -u origin main
-```
+https://github.com/jal6068/team-notes-api
